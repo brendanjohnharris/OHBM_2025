@@ -3,6 +3,8 @@ Poster file for "_Nested spatiotemporal dynamics organize hierarchical processin
 
 ## Additional links
 
+🎓: [_Nature Communications_ journal article](https://doi.org/10.1038/s41467-026-68893-4)
+
 💻: [Code repository](https://github.com/brendanjohnharris/SpatiotemporalMotifs.jl)
 
 ![OHBM2025](OHBM2025.png)
